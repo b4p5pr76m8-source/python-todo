@@ -1,1 +1,3 @@
 tasks.json
+.venv/
+__pycache__/
